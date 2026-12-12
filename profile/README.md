@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="logo.png" alt="Moneyfestum" width="420">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moneyfestum/brand/v0.2.0/logos/wordmark/wordmark-white.png">
+    <img src="https://raw.githubusercontent.com/moneyfestum/brand/v0.2.0/logos/wordmark/wordmark-black.png" alt="Moneyfestum" width="420">
+  </picture>
 </p>
 
 <p align="center"><strong>Where are your finances taking you?</strong></p>
